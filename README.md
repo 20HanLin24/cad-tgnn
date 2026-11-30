@@ -76,7 +76,7 @@ Common options (learning rate, epochs, sampling points, etc.) can be adjusted th
 
 ## Results
 
-On the public FloorPlanCAD dataset, the model reaches an 85.4% F1-score with 61.16M parameters and an average processing latency of about 6.32 seconds per drawing. Refer to the paper for the full comparison and ablation results.
+On the public FloorPlanCAD dataset, the model reaches an 85.4% F1-score with 61.16M parameters. Refer to the paper for the full comparison and ablation results.
 
 ## Citation
 

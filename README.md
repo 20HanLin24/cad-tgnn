@@ -87,5 +87,5 @@ If this repository is helpful to your work, please cite the corresponding paper:
   title   = {CAD-TGNN: A Primitive-Level Segmentation Method for Substation Electrical General Layout Drawing},
   author  = {Lin, Han and Zheng, Song and Song, Qianyun and Zhang, Yulong and Chi, Juntong and Zhu, Yuhang and Xu, Zhezhuang},
   journal = {Under review},
-  year    = {2025}
+  year    = {2026}
 }
